@@ -1,0 +1,23 @@
+# GNUstep build output
+obj/
+derived_src/
+*.app/
+*.o
+*.d
+*.m.d
+
+# GNUstep ObjectTesting artifacts
+Tests/obj/
+tests.log
+tests.sum
+oldtests.log
+oldtests.sum
+*.core
+core
+core.*
+
+# Editor / tooling
+tags
+*.swp
+*~
+.DS_Store

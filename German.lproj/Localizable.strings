@@ -1,0 +1,101 @@
+/* Clock — Deutsch (German). */
+
+/* App menu */
+"About Clock" = "Über Clock";
+"Hide" = "Ausblenden";
+"Quit" = "Beenden";
+
+/* Menus */
+"City" = "Stadt";
+"Add City…" = "Stadt hinzufügen…";
+"Remove City" = "Stadt entfernen";
+"Alarms" = "Wecker";
+"Add Alarm…" = "Wecker hinzufügen…";
+"Edit Alarm…" = "Wecker bearbeiten…";
+"Delete Alarm" = "Wecker löschen";
+"Stopwatch" = "Stoppuhr";
+"Timer" = "Timer";
+"Edit" = "Bearbeiten";
+"Cut" = "Ausschneiden";
+"Copy" = "Kopieren";
+"Paste" = "Einfügen";
+"Select All" = "Alles auswählen";
+
+/* Stopwatch menu */
+"Start  (Space)" = "Start  (Leertaste)";
+"Stop  (Space)" = "Stopp  (Leertaste)";
+"Lap  (L)" = "Runde  (L)";
+"Reset  (Esc)" = "Zurücksetzen  (Esc)";
+"Clear  (D)" = "Löschen  (D)";
+
+/* Tabs */
+"World Clock" = "Weltuhr";
+
+/* Buttons */
+"Start" = "Start";
+"Stop" = "Stopp";
+"Reset" = "Zurücksetzen";
+"Lap" = "Runde";
+"Clear" = "Löschen";
+"Cancel" = "Abbrechen";
+"Add" = "Hinzufügen";
+"Save" = "Sichern";
+"Edit…" = "Bearbeiten…";
+
+/* Add City panel */
+"Add City" = "Stadt hinzufügen";
+"Search cities" = "Städte suchen";
+
+/* Column headers */
+"Time" = "Zeit";
+"Total" = "Gesamt";
+"Stopwatch.timeColumn" = "Zeit";
+
+/* Alarm edit panel */
+"Add Alarm" = "Wecker hinzufügen";
+"Edit Alarm" = "Wecker bearbeiten";
+"Time:" = "Zeit:";
+"Label:" = "Bezeichnung:";
+"Sound:" = "Ton:";
+"Repeat:" = "Wiederholen:";
+"Alarm" = "Wecker";
+
+/* Alarm repeat categories */
+"Once" = "Einmal";
+"Every Day" = "Täglich";
+"Weekdays" = "Wochentags";
+"Weekends" = "Wochenende";
+
+/* Timer */
+"Hours" = "Stunden";
+"Minutes" = "Minuten";
+"Seconds" = "Sekunden";
+"Sound when Timer Ends:" = "Ton bei Timer-Ende:";
+
+/* Lap row */
+"Lap %ld" = "Runde %ld";
+
+/* World Clock subtitle */
+"Today" = "Heute";
+"Tomorrow" = "Morgen";
+"Yesterday" = "Gestern";
+"HRS" = "Std";
+
+/* Sound-unavailable notices */
+"Sound output unavailable" = "Tonausgabe nicht verfügbar";
+"Sound output unavailable — the timer will notify silently." = "Tonausgabe nicht verfügbar – der Timer meldet sich lautlos.";
+
+/* Quit confirmation */
+"Clock is still keeping time" = "Clock misst noch die Zeit";
+"A running timer or stopwatch, or an armed alarm, won't keep running once Clock is closed." = "Ein laufender Timer, eine laufende Stoppuhr oder ein gestellter Wecker laufen nicht weiter, sobald Clock geschlossen wird.";
+"Quit Anyway" = "Trotzdem beenden";
+
+/* Window menu */
+"Window" = "Fenster";
+"Minimize" = "Minimieren";
+"Zoom" = "Zoomen";
+"Bring All to Front" = "Alle nach vorne bringen";
+
+/* About panel */
+"A simple Clock for the Gershwin Desktop" = "Eine einfache Uhr für den Gershwin-Desktop";
+"Released under the GNU GPL, version 2 or later" = "Veröffentlicht unter der GNU GPL, Version 2 oder höher";

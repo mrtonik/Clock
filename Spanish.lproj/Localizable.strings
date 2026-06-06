@@ -1,0 +1,101 @@
+/* Clock — Español (Spanish). */
+
+/* App menu */
+"About Clock" = "Acerca de Clock";
+"Hide" = "Ocultar";
+"Quit" = "Salir";
+
+/* Menus */
+"City" = "Ciudad";
+"Add City…" = "Añadir ciudad…";
+"Remove City" = "Eliminar ciudad";
+"Alarms" = "Alarmas";
+"Add Alarm…" = "Añadir alarma…";
+"Edit Alarm…" = "Editar alarma…";
+"Delete Alarm" = "Eliminar alarma";
+"Stopwatch" = "Cronómetro";
+"Timer" = "Temporizador";
+"Edit" = "Edición";
+"Cut" = "Cortar";
+"Copy" = "Copiar";
+"Paste" = "Pegar";
+"Select All" = "Seleccionar todo";
+
+/* Stopwatch menu */
+"Start  (Space)" = "Iniciar  (Espacio)";
+"Stop  (Space)" = "Detener  (Espacio)";
+"Lap  (L)" = "Vuelta  (L)";
+"Reset  (Esc)" = "Restablecer  (Esc)";
+"Clear  (D)" = "Borrar  (D)";
+
+/* Tabs */
+"World Clock" = "Reloj mundial";
+
+/* Buttons */
+"Start" = "Iniciar";
+"Stop" = "Detener";
+"Reset" = "Restablecer";
+"Lap" = "Vuelta";
+"Clear" = "Borrar";
+"Cancel" = "Cancelar";
+"Add" = "Añadir";
+"Save" = "Guardar";
+"Edit…" = "Editar…";
+
+/* Add City panel */
+"Add City" = "Añadir ciudad";
+"Search cities" = "Buscar ciudades";
+
+/* Column headers */
+"Time" = "Hora";
+"Total" = "Total";
+"Stopwatch.timeColumn" = "Tiempo";
+
+/* Alarm edit panel */
+"Add Alarm" = "Añadir alarma";
+"Edit Alarm" = "Editar alarma";
+"Time:" = "Hora:";
+"Label:" = "Etiqueta:";
+"Sound:" = "Sonido:";
+"Repeat:" = "Repetir:";
+"Alarm" = "Alarma";
+
+/* Alarm repeat categories */
+"Once" = "Una vez";
+"Every Day" = "Todos los días";
+"Weekdays" = "Días laborables";
+"Weekends" = "Fines de semana";
+
+/* Timer */
+"Hours" = "Horas";
+"Minutes" = "Minutos";
+"Seconds" = "Segundos";
+"Sound when Timer Ends:" = "Sonido al finalizar el temporizador:";
+
+/* Lap row */
+"Lap %ld" = "Vuelta %ld";
+
+/* World Clock subtitle */
+"Today" = "Hoy";
+"Tomorrow" = "Mañana";
+"Yesterday" = "Ayer";
+"HRS" = "h";
+
+/* Sound-unavailable notices */
+"Sound output unavailable" = "Salida de sonido no disponible";
+"Sound output unavailable — the timer will notify silently." = "Salida de sonido no disponible: el temporizador avisará en silencio.";
+
+/* Quit confirmation */
+"Clock is still keeping time" = "Clock sigue midiendo el tiempo";
+"A running timer or stopwatch, or an armed alarm, won't keep running once Clock is closed." = "Un temporizador o cronómetro en curso, o una alarma activada, no seguirán funcionando una vez que se cierre Clock.";
+"Quit Anyway" = "Salir de todos modos";
+
+/* Window menu */
+"Window" = "Ventana";
+"Minimize" = "Minimizar";
+"Zoom" = "Zoom";
+"Bring All to Front" = "Traer todo al frente";
+
+/* About panel */
+"A simple Clock for the Gershwin Desktop" = "Un reloj sencillo para el escritorio Gershwin";
+"Released under the GNU GPL, version 2 or later" = "Publicado bajo la GNU GPL, versión 2 o posterior";

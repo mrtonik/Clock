@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//GNUstep//DTD plist 0.9//EN" "http://www.gnustep.org/plist-0_9.xml">
+<plist version="0.9">
+<dict>
+	<key>Africa/Abidjan</key><string>Abidjan</string>
+	<key>Africa/Accra</key><string>Accra</string>
+	<key>Africa/Addis_Ababa</key><string>Addis Abeba</string>
+	<key>Africa/Algiers</key><string>Argel</string>
+	<key>Africa/Asmara</key><string>Asmara</string>
+	<key>Africa/Bamako</key><string>Bamako</string>
+	<key>Africa/Bangui</key><string>Bangui</string>
+	<key>Africa/Banjul</key><string>Banjul</string>
+	<key>Africa/Bissau</key><string>Bissau</string>
+	<key>Africa/Blantyre</key><string>Blantyre</string>
+	<key>Africa/Brazzaville</key><string>Brazzaville</string>
+	<key>Africa/Bujumbura</key><string>Bujumbura</string>
+	<key>Africa/Cairo</key><string>El Cairo</string>
+	<key>Africa/Casablanca</key><string>Casablanca</string>
+	<key>Africa/Ceuta</key><string>Ceuta</string>
+	<key>Africa/Conakry</key><string>Conakry</string>
+	<key>Africa/Dakar</key><string>Dakar</string>
+	<key>Africa/Dar_es_Salaam</key><string>Dar es Salaam</string>
+	<key>Africa/Djibouti</key><string>Djibouti</string>
+	<key>Africa/Douala</key><string>Douala</string>
+	<key>Africa/El_Aaiun</key><string>El Aaiun</string>
+	<key>Africa/Freetown</key><string>Freetown</string>
+	<key>Africa/Gaborone</key><string>Gaborone</string>
+	<key>Africa/Harare</key><string>Harare</string>
+	<key>Africa/Johannesburg</key><string>Johannesburg</string>
+	<key>Africa/Juba</key><string>Juba</string>
+	<key>Africa/Kampala</key><string>Kampala</string>
+	<key>Africa/Khartoum</key><string>Jartum</string>
+	<key>Africa/Kigali</key><string>Kigali</string>
+	<key>Africa/Kinshasa</key><string>Kinshasa</string>
+	<key>Africa/Lagos</key><string>Lagos</string>
+	<key>Africa/Libreville</key><string>Libreville</string>
+	<key>Africa/Lome</key><string>Lome</string>
+	<key>Africa/Luanda</key><string>Luanda</string>
+	<key>Africa/Lubumbashi</key><string>Lubumbashi</string>
+	<key>Africa/Lusaka</key><string>Lusaka</string>
+	<key>Africa/Malabo</key><string>Malabo</string>
+	<key>Africa/Maputo</key><string>Maputo</string>
+	<key>Africa/Maseru</key><string>Maseru</string>
+	<key>Africa/Mbabane</key><string>Mbabane</string>
+	<key>Africa/Mogadishu</key><string>Mogadiscio</string>
+	<key>Africa/Monrovia</key><string>Monrovia</string>
+	<key>Africa/Nairobi</key><string>Nairobi</string>
+	<key>Africa/Ndjamena</key><string>Ndjamena</string>
+	<key>Africa/Niamey</key><string>Niamey</string>
+	<key>Africa/Nouakchott</key><string>Nouakchott</string>
+	<key>Africa/Ouagadougou</key><string>Ouagadougou</string>
+	<key>Africa/Porto-Novo</key><string>Porto-Novo</string>
+	<key>Africa/Sao_Tome</key><string>São Tomé</string>
+	<key>Africa/Tripoli</key><string>Trípoli</string>
+	<key>Africa/Tunis</key><string>Tunis</string>
+	<key>Africa/Windhoek</key><string>Windhoek</string>
+	<key>America/Adak</key><string>Adak</string>
+	<key>America/Anchorage</key><string>Anchorage</string>
+	<key>America/Anguilla</key><string>Anguilla</string>
+	<key>America/Antigua</key><string>Antigua</string>
+	<key>America/Araguaina</key><string>Araguaína</string>
+	<key>America/Argentina/Buenos_Aires</key><string>Buenos Aires</string>
+	<key>America/Argentina/Catamarca</key><string>Catamarca</string>
+	<key>America/Argentina/Cordoba</key><string>Córdoba</string>
+	<key>America/Argentina/Jujuy</key><string>Jujuy</string>
+	<key>America/Argentina/La_Rioja</key><string>La Rioja</string>
+	<key>America/Argentina/Mendoza</key><string>Mendoza</string>
+	<key>America/Argentina/Rio_Gallegos</key><string>Rio Gallegos</string>
+	<key>America/Argentina/Salta</key><string>Salta</string>
+	<key>America/Argentina/San_Juan</key><string>San Juan</string>
+	<key>America/Argentina/San_Luis</key><string>San Luis</string>
+	<key>America/Argentina/Tucuman</key><string>Tucuman</string>
+	<key>America/Argentina/Ushuaia</key><string>Ushuaia</string>
+	<key>America/Aruba</key><string>Aruba</string>
+	<key>America/Asuncion</key><string>Asunción</string>
+	<key>America/Atikokan</key><string>Atikokan</string>
+	<key>America/Bahia</key><string>Bahia</string>
+	<key>America/Bahia_Banderas</key><string>Bahia Banderas</string>
+	<key>America/Barbados</key><string>Barbados</string>
+	<key>America/Belem</key><string>Belém</string>
+	<key>America/Belize</key><string>Belize</string>
+	<key>America/Blanc-Sablon</key><string>Blanc-Sablon</string>
+	<key>America/Boa_Vista</key><string>Boa Vista</string>
+	<key>America/Bogota</key><string>Bogotá</string>
+	<key>America/Boise</key><string>Boise</string>
+	<key>America/Cambridge_Bay</key><string>Cambridge Bay</string>
+	<key>America/Campo_Grande</key><string>Campo Grande</string>
+	<key>America/Cancun</key><string>Cancún</string>
+	<key>America/Caracas</key><string>Caracas</string>
+	<key>America/Cayenne</key><string>Cayenne</string>
+	<key>America/Cayman</key><string>Cayman</string>
+	<key>America/Chicago</key><string>Chicago</string>
+	<key>America/Chihuahua</key><string>Chihuahua</string>
+	<key>America/Ciudad_Juarez</key><string>Ciudad Juarez</string>
+	<key>America/Costa_Rica</key><string>Costa Rica</string>
+	<key>America/Coyhaique</key><string>Coyhaique</string>
+	<key>America/Creston</key><string>Creston</string>
+	<key>America/Cuiaba</key><string>Cuiaba</string>
+	<key>America/Curacao</key><string>Curaçao</string>
+	<key>America/Danmarkshavn</key><string>Danmarkshavn</string>
+	<key>America/Dawson</key><string>Dawson</string>
+	<key>America/Dawson_Creek</key><string>Dawson Creek</string>
+	<key>America/Denver</key><string>Denver</string>
+	<key>America/Detroit</key><string>Detroit</string>
+	<key>America/Dominica</key><string>Dominica</string>
+	<key>America/Edmonton</key><string>Edmonton</string>
+	<key>America/Eirunepe</key><string>Eirunepe</string>
+	<key>America/El_Salvador</key><string>El Salvador</string>
+	<key>America/Fort_Nelson</key><string>Fort Nelson</string>
+	<key>America/Fortaleza</key><string>Fortaleza</string>
+	<key>America/Glace_Bay</key><string>Glace Bay</string>
+	<key>America/Goose_Bay</key><string>Goose Bay</string>
+	<key>America/Grand_Turk</key><string>Grand Turk</string>
+	<key>America/Grenada</key><string>Grenada</string>
+	<key>America/Guadeloupe</key><string>Guadeloupe</string>
+	<key>America/Guatemala</key><string>Guatemala</string>
+	<key>America/Guayaquil</key><string>Guayaquil</string>
+	<key>America/Guyana</key><string>Guyana</string>
+	<key>America/Halifax</key><string>Halifax</string>
+	<key>America/Havana</key><string>La Habana</string>
+	<key>America/Hermosillo</key><string>Hermosillo</string>
+	<key>America/Indiana/Indianapolis</key><string>Indianapolis</string>
+	<key>America/Indiana/Knox</key><string>Knox</string>
+	<key>America/Indiana/Marengo</key><string>Marengo</string>
+	<key>America/Indiana/Petersburg</key><string>Petersburg</string>
+	<key>America/Indiana/Tell_City</key><string>Tell City</string>
+	<key>America/Indiana/Vevay</key><string>Vevay</string>
+	<key>America/Indiana/Vincennes</key><string>Vincennes</string>
+	<key>America/Indiana/Winamac</key><string>Winamac</string>
+	<key>America/Inuvik</key><string>Inuvik</string>
+	<key>America/Iqaluit</key><string>Iqaluit</string>
+	<key>America/Jamaica</key><string>Jamaica</string>
+	<key>America/Juneau</key><string>Juneau</string>
+	<key>America/Kentucky/Louisville</key><string>Louisville</string>
+	<key>America/Kentucky/Monticello</key><string>Monticello</string>
+	<key>America/Kralendijk</key><string>Kralendijk</string>
+	<key>America/La_Paz</key><string>La Paz</string>
+	<key>America/Lima</key><string>Lima</string>
+	<key>America/Los_Angeles</key><string>Los Ángeles</string>
+	<key>America/Lower_Princes</key><string>Lower Princes</string>
+	<key>America/Maceio</key><string>Maceió</string>
+	<key>America/Managua</key><string>Managua</string>
+	<key>America/Manaus</key><string>Manaus</string>
+	<key>America/Marigot</key><string>Marigot</string>
+	<key>America/Martinique</key><string>Martinique</string>
+	<key>America/Matamoros</key><string>Matamoros</string>
+	<key>America/Mazatlan</key><string>Mazatlan</string>
+	<key>America/Menominee</key><string>Menominee</string>
+	<key>America/Merida</key><string>Mérida</string>
+	<key>America/Metlakatla</key><string>Metlakatla</string>
+	<key>America/Mexico_City</key><string>Ciudad de México</string>
+	<key>America/Miquelon</key><string>Miquelon</string>
+	<key>America/Moncton</key><string>Moncton</string>
+	<key>America/Monterrey</key><string>Monterrey</string>
+	<key>America/Montevideo</key><string>Montevideo</string>
+	<key>America/Montserrat</key><string>Montserrat</string>
+	<key>America/Nassau</key><string>Nassau</string>
+	<key>America/New_York</key><string>New York</string>
+	<key>America/Nome</key><string>Nome</string>
+	<key>America/Noronha</key><string>Noronha</string>
+	<key>America/North_Dakota/Beulah</key><string>Beulah</string>
+	<key>America/North_Dakota/Center</key><string>Center</string>
+	<key>America/North_Dakota/New_Salem</key><string>New Salem</string>
+	<key>America/Nuuk</key><string>Nuuk</string>
+	<key>America/Ojinaga</key><string>Ojinaga</string>
+	<key>America/Panama</key><string>Panama</string>
+	<key>America/Paramaribo</key><string>Paramaribo</string>
+	<key>America/Phoenix</key><string>Phoenix</string>
+	<key>America/Port-au-Prince</key><string>Port-au-Prince</string>
+	<key>America/Port_of_Spain</key><string>Port of Spain</string>
+	<key>America/Porto_Velho</key><string>Porto Velho</string>
+	<key>America/Puerto_Rico</key><string>Puerto Rico</string>
+	<key>America/Punta_Arenas</key><string>Punta Arenas</string>
+	<key>America/Rankin_Inlet</key><string>Rankin Inlet</string>
+	<key>America/Recife</key><string>Recife</string>
+	<key>America/Regina</key><string>Regina</string>
+	<key>America/Resolute</key><string>Resolute</string>
+	<key>America/Rio_Branco</key><string>Rio Branco</string>
+	<key>America/Santarem</key><string>Santarem</string>
+	<key>America/Santiago</key><string>Santiago</string>
+	<key>America/Santo_Domingo</key><string>Santo Domingo</string>
+	<key>America/Sao_Paulo</key><string>São Paulo</string>
+	<key>America/Scoresbysund</key><string>Scoresbysund</string>
+	<key>America/Sitka</key><string>Sitka</string>
+	<key>America/St_Barthelemy</key><string>St Barthelemy</string>
+	<key>America/St_Johns</key><string>St Johns</string>
+	<key>America/St_Kitts</key><string>St Kitts</string>
+	<key>America/St_Lucia</key><string>St Lucia</string>
+	<key>America/St_Thomas</key><string>St Thomas</string>
+	<key>America/St_Vincent</key><string>St Vincent</string>
+	<key>America/Swift_Current</key><string>Swift Current</string>
+	<key>America/Tegucigalpa</key><string>Tegucigalpa</string>
+	<key>America/Thule</key><string>Thule</string>
+	<key>America/Tijuana</key><string>Tijuana</string>
+	<key>America/Toronto</key><string>Toronto</string>
+	<key>America/Tortola</key><string>Tortola</string>
+	<key>America/Vancouver</key><string>Vancouver</string>
+	<key>America/Whitehorse</key><string>Whitehorse</string>
+	<key>America/Winnipeg</key><string>Winnipeg</string>
+	<key>America/Yakutat</key><string>Yakutat</string>
+	<key>Antarctica/Casey</key><string>Casey</string>
+	<key>Antarctica/Davis</key><string>Davis</string>
+	<key>Antarctica/DumontDUrville</key><string>DumontDUrville</string>
+	<key>Antarctica/Macquarie</key><string>Macquarie</string>
+	<key>Antarctica/Mawson</key><string>Mawson</string>
+	<key>Antarctica/McMurdo</key><string>McMurdo</string>
+	<key>Antarctica/Palmer</key><string>Palmer</string>
+	<key>Antarctica/Rothera</key><string>Rothera</string>
+	<key>Antarctica/Syowa</key><string>Syowa</string>
+	<key>Antarctica/Troll</key><string>Troll</string>
+	<key>Antarctica/Vostok</key><string>Vostok</string>
+	<key>Arctic/Longyearbyen</key><string>Longyearbyen</string>
+	<key>Asia/Aden</key><string>Aden</string>
+	<key>Asia/Almaty</key><string>Almaty</string>
+	<key>Asia/Amman</key><string>Amman</string>
+	<key>Asia/Anadyr</key><string>Anadyr</string>
+	<key>Asia/Aqtau</key><string>Aqtau</string>
+	<key>Asia/Aqtobe</key><string>Aqtobe</string>
+	<key>Asia/Ashgabat</key><string>Asjabad</string>
+	<key>Asia/Atyrau</key><string>Atyrau</string>
+	<key>Asia/Baghdad</key><string>Bagdad</string>
+	<key>Asia/Bahrain</key><string>Bahrain</string>
+	<key>Asia/Baku</key><string>Baku</string>
+	<key>Asia/Bangkok</key><string>Bangkok</string>
+	<key>Asia/Barnaul</key><string>Barnaul</string>
+	<key>Asia/Beirut</key><string>Beirut</string>
+	<key>Asia/Bishkek</key><string>Biskek</string>
+	<key>Asia/Brunei</key><string>Brunei</string>
+	<key>Asia/Chita</key><string>Chita</string>
+	<key>Asia/Colombo</key><string>Colombo</string>
+	<key>Asia/Damascus</key><string>Damasco</string>
+	<key>Asia/Dhaka</key><string>Dhaka</string>
+	<key>Asia/Dili</key><string>Dili</string>
+	<key>Asia/Dubai</key><string>Dubai</string>
+	<key>Asia/Dushanbe</key><string>Dushanbe</string>
+	<key>Asia/Famagusta</key><string>Famagusta</string>
+	<key>Asia/Gaza</key><string>Gaza</string>
+	<key>Asia/Hebron</key><string>Hebron</string>
+	<key>Asia/Ho_Chi_Minh</key><string>Ho Chi Minh</string>
+	<key>Asia/Hong_Kong</key><string>Hong Kong</string>
+	<key>Asia/Hovd</key><string>Hovd</string>
+	<key>Asia/Irkutsk</key><string>Irkutsk</string>
+	<key>Asia/Jakarta</key><string>Jakarta</string>
+	<key>Asia/Jayapura</key><string>Jayapura</string>
+	<key>Asia/Jerusalem</key><string>Jerusalén</string>
+	<key>Asia/Kabul</key><string>Kabul</string>
+	<key>Asia/Kamchatka</key><string>Kamchatka</string>
+	<key>Asia/Karachi</key><string>Karachi</string>
+	<key>Asia/Kathmandu</key><string>Katmandú</string>
+	<key>Asia/Khandyga</key><string>Khandyga</string>
+	<key>Asia/Kolkata</key><string>Kolkata</string>
+	<key>Asia/Krasnoyarsk</key><string>Krasnoyarsk</string>
+	<key>Asia/Kuala_Lumpur</key><string>Kuala Lumpur</string>
+	<key>Asia/Kuching</key><string>Kuching</string>
+	<key>Asia/Kuwait</key><string>Kuwait</string>
+	<key>Asia/Macau</key><string>Macau</string>
+	<key>Asia/Magadan</key><string>Magadan</string>
+	<key>Asia/Makassar</key><string>Makassar</string>
+	<key>Asia/Manila</key><string>Manila</string>
+	<key>Asia/Muscat</key><string>Mascate</string>
+	<key>Asia/Nicosia</key><string>Nicosia</string>
+	<key>Asia/Novokuznetsk</key><string>Novokuznetsk</string>
+	<key>Asia/Novosibirsk</key><string>Novosibirsk</string>
+	<key>Asia/Omsk</key><string>Omsk</string>
+	<key>Asia/Oral</key><string>Oral</string>
+	<key>Asia/Phnom_Penh</key><string>Phnom Penh</string>
+	<key>Asia/Pontianak</key><string>Pontianak</string>
+	<key>Asia/Pyongyang</key><string>Pionyang</string>
+	<key>Asia/Qatar</key><string>Catar</string>
+	<key>Asia/Qostanay</key><string>Qostanay</string>
+	<key>Asia/Qyzylorda</key><string>Qyzylorda</string>
+	<key>Asia/Riyadh</key><string>Riad</string>
+	<key>Asia/Sakhalin</key><string>Sakhalin</string>
+	<key>Asia/Samarkand</key><string>Samarkand</string>
+	<key>Asia/Seoul</key><string>Seúl</string>
+	<key>Asia/Shanghai</key><string>Shanghai</string>
+	<key>Asia/Singapore</key><string>Singapore</string>
+	<key>Asia/Srednekolymsk</key><string>Srednekolymsk</string>
+	<key>Asia/Taipei</key><string>Taipéi</string>
+	<key>Asia/Tashkent</key><string>Taskent</string>
+	<key>Asia/Tbilisi</key><string>Tbilisi</string>
+	<key>Asia/Tehran</key><string>Teherán</string>
+	<key>Asia/Thimphu</key><string>Thimphu</string>
+	<key>Asia/Tokyo</key><string>Tokio</string>
+	<key>Asia/Tomsk</key><string>Tomsk</string>
+	<key>Asia/Ulaanbaatar</key><string>Ulán Bator</string>
+	<key>Asia/Urumqi</key><string>Urumqi</string>
+	<key>Asia/Ust-Nera</key><string>Ust-Nera</string>
+	<key>Asia/Vientiane</key><string>Vientiane</string>
+	<key>Asia/Vladivostok</key><string>Vladivostok</string>
+	<key>Asia/Yakutsk</key><string>Yakutsk</string>
+	<key>Asia/Yangon</key><string>Yangon</string>
+	<key>Asia/Yekaterinburg</key><string>Yekaterinburg</string>
+	<key>Asia/Yerevan</key><string>Ereván</string>
+	<key>Atlantic/Azores</key><string>Azores</string>
+	<key>Atlantic/Bermuda</key><string>Bermuda</string>
+	<key>Atlantic/Canary</key><string>Canary</string>
+	<key>Atlantic/Cape_Verde</key><string>Cape Verde</string>
+	<key>Atlantic/Faroe</key><string>Faroe</string>
+	<key>Atlantic/Madeira</key><string>Madeira</string>
+	<key>Atlantic/Reykjavik</key><string>Reykjavik</string>
+	<key>Atlantic/South_Georgia</key><string>South Georgia</string>
+	<key>Atlantic/St_Helena</key><string>St Helena</string>
+	<key>Atlantic/Stanley</key><string>Stanley</string>
+	<key>Australia/Adelaide</key><string>Adelaide</string>
+	<key>Australia/Brisbane</key><string>Brisbane</string>
+	<key>Australia/Broken_Hill</key><string>Broken Hill</string>
+	<key>Australia/Darwin</key><string>Darwin</string>
+	<key>Australia/Eucla</key><string>Eucla</string>
+	<key>Australia/Hobart</key><string>Hobart</string>
+	<key>Australia/Lindeman</key><string>Lindeman</string>
+	<key>Australia/Lord_Howe</key><string>Lord Howe</string>
+	<key>Australia/Melbourne</key><string>Melbourne</string>
+	<key>Australia/Perth</key><string>Perth</string>
+	<key>Australia/Sydney</key><string>Sydney</string>
+	<key>Europe/Amsterdam</key><string>Amsterdam</string>
+	<key>Europe/Andorra</key><string>Andorra</string>
+	<key>Europe/Astrakhan</key><string>Astrakhan</string>
+	<key>Europe/Athens</key><string>Atenas</string>
+	<key>Europe/Belgrade</key><string>Belgrado</string>
+	<key>Europe/Berlin</key><string>Berlin</string>
+	<key>Europe/Bratislava</key><string>Bratislava</string>
+	<key>Europe/Brussels</key><string>Bruselas</string>
+	<key>Europe/Bucharest</key><string>Bucarest</string>
+	<key>Europe/Budapest</key><string>Budapest</string>
+	<key>Europe/Busingen</key><string>Busingen</string>
+	<key>Europe/Chisinau</key><string>Chisinau</string>
+	<key>Europe/Copenhagen</key><string>Copenhague</string>
+	<key>Europe/Dublin</key><string>Dublin</string>
+	<key>Europe/Gibraltar</key><string>Gibraltar</string>
+	<key>Europe/Guernsey</key><string>Guernsey</string>
+	<key>Europe/Helsinki</key><string>Helsinki</string>
+	<key>Europe/Isle_of_Man</key><string>Isle of Man</string>
+	<key>Europe/Istanbul</key><string>Estambul</string>
+	<key>Europe/Jersey</key><string>Jersey</string>
+	<key>Europe/Kaliningrad</key><string>Kaliningrad</string>
+	<key>Europe/Kirov</key><string>Kirov</string>
+	<key>Europe/Kyiv</key><string>Kiev</string>
+	<key>Europe/Lisbon</key><string>Lisboa</string>
+	<key>Europe/Ljubljana</key><string>Ljubljana</string>
+	<key>Europe/London</key><string>Londres</string>
+	<key>Europe/Luxembourg</key><string>Luxemburgo</string>
+	<key>Europe/Madrid</key><string>Madrid</string>
+	<key>Europe/Malta</key><string>Malta</string>
+	<key>Europe/Mariehamn</key><string>Mariehamn</string>
+	<key>Europe/Minsk</key><string>Minsk</string>
+	<key>Europe/Monaco</key><string>Monaco</string>
+	<key>Europe/Moscow</key><string>Moscú</string>
+	<key>Europe/Oslo</key><string>Oslo</string>
+	<key>Europe/Paris</key><string>París</string>
+	<key>Europe/Podgorica</key><string>Podgorica</string>
+	<key>Europe/Prague</key><string>Praga</string>
+	<key>Europe/Riga</key><string>Riga</string>
+	<key>Europe/Rome</key><string>Roma</string>
+	<key>Europe/Samara</key><string>Samara</string>
+	<key>Europe/San_Marino</key><string>San Marino</string>
+	<key>Europe/Sarajevo</key><string>Sarajevo</string>
+	<key>Europe/Saratov</key><string>Saratov</string>
+	<key>Europe/Simferopol</key><string>Simferopol</string>
+	<key>Europe/Skopje</key><string>Skopje</string>
+	<key>Europe/Sofia</key><string>Sofia</string>
+	<key>Europe/Stockholm</key><string>Stockholm</string>
+	<key>Europe/Tallinn</key><string>Tallinn</string>
+	<key>Europe/Tirane</key><string>Tirana</string>
+	<key>Europe/Ulyanovsk</key><string>Ulyanovsk</string>
+	<key>Europe/Vaduz</key><string>Vaduz</string>
+	<key>Europe/Vatican</key><string>Vatican</string>
+	<key>Europe/Vienna</key><string>Viena</string>
+	<key>Europe/Vilnius</key><string>Vilnius</string>
+	<key>Europe/Volgograd</key><string>Volgograd</string>
+	<key>Europe/Warsaw</key><string>Varsovia</string>
+	<key>Europe/Zagreb</key><string>Zagreb</string>
+	<key>Europe/Zurich</key><string>Zúrich</string>
+	<key>Indian/Antananarivo</key><string>Antananarivo</string>
+	<key>Indian/Chagos</key><string>Chagos</string>
+	<key>Indian/Christmas</key><string>Christmas</string>
+	<key>Indian/Cocos</key><string>Cocos</string>
+	<key>Indian/Comoro</key><string>Comoro</string>
+	<key>Indian/Kerguelen</key><string>Kerguelen</string>
+	<key>Indian/Mahe</key><string>Mahe</string>
+	<key>Indian/Maldives</key><string>Maldives</string>
+	<key>Indian/Mauritius</key><string>Mauritius</string>
+	<key>Indian/Mayotte</key><string>Mayotte</string>
+	<key>Indian/Reunion</key><string>Réunion</string>
+	<key>Pacific/Apia</key><string>Apia</string>
+	<key>Pacific/Auckland</key><string>Auckland</string>
+	<key>Pacific/Bougainville</key><string>Bougainville</string>
+	<key>Pacific/Chatham</key><string>Chatham</string>
+	<key>Pacific/Chuuk</key><string>Chuuk</string>
+	<key>Pacific/Easter</key><string>Isla de Pascua</string>
+	<key>Pacific/Efate</key><string>Efate</string>
+	<key>Pacific/Fakaofo</key><string>Fakaofo</string>
+	<key>Pacific/Fiji</key><string>Fiyi</string>
+	<key>Pacific/Funafuti</key><string>Funafuti</string>
+	<key>Pacific/Galapagos</key><string>Galapagos</string>
+	<key>Pacific/Gambier</key><string>Gambier</string>
+	<key>Pacific/Guadalcanal</key><string>Guadalcanal</string>
+	<key>Pacific/Guam</key><string>Guam</string>
+	<key>Pacific/Honolulu</key><string>Honolulu</string>
+	<key>Pacific/Kanton</key><string>Kanton</string>
+	<key>Pacific/Kiritimati</key><string>Kiritimati</string>
+	<key>Pacific/Kosrae</key><string>Kosrae</string>
+	<key>Pacific/Kwajalein</key><string>Kwajalein</string>
+	<key>Pacific/Majuro</key><string>Majuro</string>
+	<key>Pacific/Marquesas</key><string>Marquesas</string>
+	<key>Pacific/Midway</key><string>Midway</string>
+	<key>Pacific/Nauru</key><string>Nauru</string>
+	<key>Pacific/Niue</key><string>Niue</string>
+	<key>Pacific/Norfolk</key><string>Norfolk</string>
+	<key>Pacific/Noumea</key><string>Nouméa</string>
+	<key>Pacific/Pago_Pago</key><string>Pago Pago</string>
+	<key>Pacific/Palau</key><string>Palau</string>
+	<key>Pacific/Pitcairn</key><string>Pitcairn</string>
+	<key>Pacific/Pohnpei</key><string>Pohnpei</string>
+	<key>Pacific/Port_Moresby</key><string>Port Moresby</string>
+	<key>Pacific/Rarotonga</key><string>Rarotonga</string>
+	<key>Pacific/Saipan</key><string>Saipan</string>
+	<key>Pacific/Tahiti</key><string>Tahiti</string>
+	<key>Pacific/Tarawa</key><string>Tarawa</string>
+	<key>Pacific/Tongatapu</key><string>Tongatapu</string>
+	<key>Pacific/Wake</key><string>Wake</string>
+	<key>Pacific/Wallis</key><string>Wallis</string>
+</dict>
+</plist>

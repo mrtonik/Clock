@@ -1,0 +1,101 @@
+/* Clock — English (base). Keys are the English source strings. */
+
+/* App menu */
+"About Clock" = "About Clock";
+"Hide" = "Hide";
+"Quit" = "Quit";
+
+/* Menus */
+"City" = "City";
+"Add City…" = "Add City…";
+"Remove City" = "Remove City";
+"Alarms" = "Alarms";
+"Add Alarm…" = "Add Alarm…";
+"Edit Alarm…" = "Edit Alarm…";
+"Delete Alarm" = "Delete Alarm";
+"Stopwatch" = "Stopwatch";
+"Timer" = "Timer";
+"Edit" = "Edit";
+"Cut" = "Cut";
+"Copy" = "Copy";
+"Paste" = "Paste";
+"Select All" = "Select All";
+
+/* Stopwatch menu (key spelled into the title) */
+"Start  (Space)" = "Start  (Space)";
+"Stop  (Space)" = "Stop  (Space)";
+"Lap  (L)" = "Lap  (L)";
+"Reset  (Esc)" = "Reset  (Esc)";
+"Clear  (D)" = "Clear  (D)";
+
+/* Tabs */
+"World Clock" = "World Clock";
+
+/* Buttons */
+"Start" = "Start";
+"Stop" = "Stop";
+"Reset" = "Reset";
+"Lap" = "Lap";
+"Clear" = "Clear";
+"Cancel" = "Cancel";
+"Add" = "Add";
+"Save" = "Save";
+"Edit…" = "Edit…";
+
+/* Add City panel */
+"Add City" = "Add City";
+"Search cities" = "Search cities";
+
+/* Column headers */
+"Time" = "Time";
+"Total" = "Total";
+"Stopwatch.timeColumn" = "Time";
+
+/* Alarm edit panel */
+"Add Alarm" = "Add Alarm";
+"Edit Alarm" = "Edit Alarm";
+"Time:" = "Time:";
+"Label:" = "Label:";
+"Sound:" = "Sound:";
+"Repeat:" = "Repeat:";
+"Alarm" = "Alarm";
+
+/* Alarm repeat categories */
+"Once" = "Once";
+"Every Day" = "Every Day";
+"Weekdays" = "Weekdays";
+"Weekends" = "Weekends";
+
+/* Timer */
+"Hours" = "Hours";
+"Minutes" = "Minutes";
+"Seconds" = "Seconds";
+"Sound when Timer Ends:" = "Sound when Timer Ends:";
+
+/* Lap row */
+"Lap %ld" = "Lap %ld";
+
+/* World Clock subtitle */
+"Today" = "Today";
+"Tomorrow" = "Tomorrow";
+"Yesterday" = "Yesterday";
+"HRS" = "HRS";
+
+/* Sound-unavailable notices */
+"Sound output unavailable" = "Sound output unavailable";
+"Sound output unavailable — the timer will notify silently." = "Sound output unavailable — the timer will notify silently.";
+
+/* Quit confirmation */
+"Clock is still keeping time" = "Clock is still keeping time";
+"A running timer or stopwatch, or an armed alarm, won't keep running once Clock is closed." = "A running timer or stopwatch, or an armed alarm, won't keep running once Clock is closed.";
+"Quit Anyway" = "Quit Anyway";
+
+/* Window menu */
+"Window" = "Window";
+"Minimize" = "Minimize";
+"Zoom" = "Zoom";
+"Bring All to Front" = "Bring All to Front";
+
+/* About panel */
+"A simple Clock for the Gershwin Desktop" = "A simple Clock for the Gershwin Desktop";
+"Released under the GNU GPL, version 2 or later" = "Released under the GNU GPL, version 2 or later";

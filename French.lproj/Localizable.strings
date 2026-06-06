@@ -1,0 +1,101 @@
+/* Clock — Français (French). */
+
+/* App menu */
+"About Clock" = "À propos de Clock";
+"Hide" = "Masquer";
+"Quit" = "Quitter";
+
+/* Menus */
+"City" = "Ville";
+"Add City…" = "Ajouter une ville…";
+"Remove City" = "Supprimer la ville";
+"Alarms" = "Alarmes";
+"Add Alarm…" = "Ajouter une alarme…";
+"Edit Alarm…" = "Modifier l'alarme…";
+"Delete Alarm" = "Supprimer l'alarme";
+"Stopwatch" = "Chronomètre";
+"Timer" = "Minuteur";
+"Edit" = "Édition";
+"Cut" = "Couper";
+"Copy" = "Copier";
+"Paste" = "Coller";
+"Select All" = "Tout sélectionner";
+
+/* Stopwatch menu */
+"Start  (Space)" = "Démarrer  (Espace)";
+"Stop  (Space)" = "Arrêter  (Espace)";
+"Lap  (L)" = "Tour  (L)";
+"Reset  (Esc)" = "Réinitialiser  (Échap)";
+"Clear  (D)" = "Effacer  (D)";
+
+/* Tabs */
+"World Clock" = "Horloge mondiale";
+
+/* Buttons */
+"Start" = "Démarrer";
+"Stop" = "Arrêter";
+"Reset" = "Réinitialiser";
+"Lap" = "Tour";
+"Clear" = "Effacer";
+"Cancel" = "Annuler";
+"Add" = "Ajouter";
+"Save" = "Enregistrer";
+"Edit…" = "Modifier…";
+
+/* Add City panel */
+"Add City" = "Ajouter une ville";
+"Search cities" = "Rechercher des villes";
+
+/* Column headers */
+"Time" = "Heure";
+"Total" = "Total";
+"Stopwatch.timeColumn" = "Temps";
+
+/* Alarm edit panel */
+"Add Alarm" = "Ajouter une alarme";
+"Edit Alarm" = "Modifier l'alarme";
+"Time:" = "Heure :";
+"Label:" = "Libellé :";
+"Sound:" = "Son :";
+"Repeat:" = "Répéter :";
+"Alarm" = "Alarme";
+
+/* Alarm repeat categories */
+"Once" = "Une fois";
+"Every Day" = "Tous les jours";
+"Weekdays" = "En semaine";
+"Weekends" = "Le week-end";
+
+/* Timer */
+"Hours" = "Heures";
+"Minutes" = "Minutes";
+"Seconds" = "Secondes";
+"Sound when Timer Ends:" = "Son à la fin du minuteur :";
+
+/* Lap row */
+"Lap %ld" = "Tour %ld";
+
+/* World Clock subtitle */
+"Today" = "Aujourd'hui";
+"Tomorrow" = "Demain";
+"Yesterday" = "Hier";
+"HRS" = "h";
+
+/* Sound-unavailable notices */
+"Sound output unavailable" = "Sortie audio indisponible";
+"Sound output unavailable — the timer will notify silently." = "Sortie audio indisponible — le minuteur signalera sans son.";
+
+/* Quit confirmation */
+"Clock is still keeping time" = "Clock continue de mesurer le temps";
+"A running timer or stopwatch, or an armed alarm, won't keep running once Clock is closed." = "Un minuteur ou un chronomètre en cours, ou une alarme activée, ne continueront pas de fonctionner une fois Clock fermé.";
+"Quit Anyway" = "Quitter quand même";
+
+/* Window menu */
+"Window" = "Fenêtre";
+"Minimize" = "Réduire";
+"Zoom" = "Zoom";
+"Bring All to Front" = "Tout ramener au premier plan";
+
+/* About panel */
+"A simple Clock for the Gershwin Desktop" = "Une horloge simple pour le bureau Gershwin";
+"Released under the GNU GPL, version 2 or later" = "Distribué sous licence GNU GPL, version 2 ou ultérieure";

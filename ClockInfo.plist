@@ -1,0 +1,7 @@
+{
+  ApplicationDescription = "World clock, alarms, stopwatch and timer.";
+  CFBundleIdentifier = "org.gershwin.Clock";
+  CFBundleIconFile = "Clock.tiff";
+  CFBundleShortVersionString = "0.1";
+  CFBundleVersion = "1";
+}
