@@ -69,6 +69,8 @@ to their IANA spelling (e.g. "Busingen" rather than "Büsingen").
 
 - Alarms and timers ring **only while Clock is open** — there is no background scheduler.
   Clock warns you on quit if a timer or stopwatch is running, or an alarm is armed.
+- Clock uses a hard coded Mono font for displaying Tabular numbers.
+  Unfortunately there seems to be no way of using OpenType Font features in GNUstep at the moment. Ideally we would use the Eau default fonts (Inter) ‘tnum’ feature.
 
 ## License
 
