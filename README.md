@@ -59,9 +59,6 @@ Clock builds **in place** — there is no install step and no root required. Mov
 gmake
 ```
 
-The build produces `Clock.app` in the project directory; it does not assume its
-install location, so you can move it to `~/Applications` (or anywhere) and run it from there.
-
 ## Localization
 
 Clock ships in English, German, French, and Spanish. **Help wanted:** native review of the
