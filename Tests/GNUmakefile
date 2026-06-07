@@ -6,7 +6,7 @@ include $(GNUSTEP_MAKEFILES)/common.make
 
 GNUSTEP_OBJ_DIR=./obj
 
-TEST_TOOL_NAME =  alarmschedule stopwatchformat timerformat worldclockformat
+TEST_TOOL_NAME =  alarmentry alarmschedule stopwatchformat timerformat worldclockentry worldclockformat
 
 ADDITIONAL_CPPFLAGS += -I$(GNUSTEP_MAKEFILES)/TestFramework
 
@@ -21,9 +21,11 @@ ADDITIONAL_OBJCFLAGS += -Wno-deprecated
 ADDITIONAL_OBJCCFLAGS += -Wno-deprecated
 
 
+alarmentry_OBJC_FILES=alarmentry.m
 alarmschedule_OBJC_FILES=alarmschedule.m
 stopwatchformat_OBJC_FILES=stopwatchformat.m
 timerformat_OBJC_FILES=timerformat.m
+worldclockentry_OBJC_FILES=worldclockentry.m
 worldclockformat_OBJC_FILES=worldclockformat.m
 
 -include GNUmakefile.preamble

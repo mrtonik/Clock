@@ -6,3 +6,5 @@ worldclockformat_OBJC_FILES += ../WorldClockFormat.m
 stopwatchformat_OBJC_FILES += ../StopwatchFormat.m
 timerformat_OBJC_FILES += ../TimerFormat.m
 alarmschedule_OBJC_FILES += ../AlarmScheduleFormat.m
+alarmentry_OBJC_FILES += ../AlarmEntry.m
+worldclockentry_OBJC_FILES += ../WorldClockEntry.m ../CityDatabase.m
