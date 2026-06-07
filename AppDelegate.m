@@ -372,6 +372,12 @@ static NSString *const SectionTimer = @"Timer";
                     defer:NO];
   [_window setTitle:@"Clock"];
   [_window setMinSize:NSMakeSize(APPM_WIN_MIN_W, 380)];
+  // Single-window app: route the window-manager close button through
+  // -terminate: (see -windowShouldClose:) so the quit-warning alert runs before
+  // the window is ever torn down. setReleasedWhenClosed:NO guards _window from
+  // becoming a dangling pointer should it ever close by another route.
+  [_window setReleasedWhenClosed:NO];
+  [_window setDelegate:self];
 
   CGFloat inset = APPM_SPACE_8;
   _tabView = [[[NSTabView alloc] initWithFrame:NSMakeRect(inset, inset,
@@ -425,8 +431,16 @@ static NSString *const SectionTimer = @"Timer";
   return ([alert runModal] == NSAlertFirstButtonReturn) ? NSTerminateNow : NSTerminateCancel;
 }
 
-- (BOOL)applicationShouldTerminateAfterLastWindowClosed:(NSApplication *)app {
-  return YES;
+// The window-manager close button reaches here via -performClose:. Route it
+// through -terminate: (same path as menu Quit) so -applicationShouldTerminate:
+// runs the quit-warning alert first, then return NO so the window is never closed
+// out from under a cancelled quit. If termination proceeds, the app exits and the
+// return value is moot. Because the window thus never closes on its own,
+// -applicationShouldTerminateAfterLastWindowClosed: is intentionally not
+// implemented (it would re-introduce the close-then-ask ordering this avoids).
+- (BOOL)windowShouldClose:(id)sender {
+  [NSApp terminate:sender];
+  return NO;
 }
 
 @end

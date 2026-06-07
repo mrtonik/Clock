@@ -8,7 +8,7 @@
 @class TimerController;
 @class AlarmController;
 
-@interface AppDelegate : NSObject <NSTabViewDelegate>
+@interface AppDelegate : NSObject <NSTabViewDelegate, NSWindowDelegate>
 {
   NSWindow *_window;
   NSTabView *_tabView;
