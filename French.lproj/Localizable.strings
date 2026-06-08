@@ -72,6 +72,15 @@
 "Seconds" = "Secondes";
 "Sound when Timer Ends:" = "Son à la fin du minuteur :";
 
+/* End-of-timer alert + natural-language duration (singular / plural per unit) */
+"Timer Finished" = "Minuteur terminé";
+"%ld hour" = "%ld heure";
+"%ld hours" = "%ld heures";
+"%ld minute" = "%ld minute";
+"%ld minutes" = "%ld minutes";
+"%ld second" = "%ld seconde";
+"%ld seconds" = "%ld secondes";
+
 /* Lap row */
 "Lap %ld" = "Tour %ld";
 

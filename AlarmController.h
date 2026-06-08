@@ -30,7 +30,6 @@
   NSDateFormatter *_onceFormatter;  // localized date for a one-shot's next fire
 
   NSSound *_alarmSound;       // looping ring (nil when silent)
-  NSTimeInterval _ringStart;  // when the current ring began (for the 5-minute cap)
   BOOL _ringing;
 }
 

@@ -72,6 +72,15 @@
 "Seconds" = "Seconds";
 "Sound when Timer Ends:" = "Sound when Timer Ends:";
 
+/* End-of-timer alert + natural-language duration (singular / plural per unit) */
+"Timer Finished" = "Timer Finished";
+"%ld hour" = "%ld hour";
+"%ld hours" = "%ld hours";
+"%ld minute" = "%ld minute";
+"%ld minutes" = "%ld minutes";
+"%ld second" = "%ld second";
+"%ld seconds" = "%ld seconds";
+
 /* Lap row */
 "Lap %ld" = "Lap %ld";
 

@@ -3,7 +3,7 @@
 
 #import "TimerField.h"
 
-static const CGFloat TimerFieldStepperWidth = 15.0;
+static const CGFloat TimerFieldStepperWidth = 19.0;  // ≈ Aqua regular stepper width
 
 @implementation TimerField
 
@@ -21,7 +21,7 @@ static const CGFloat TimerFieldStepperWidth = 15.0;
     // the widget, the stepper a fixed strip on its right. Keeping them separate
     // (rather than the stepper on top of the box's right edge) means the centred
     // digits never collide with the arrows, whatever the box width.
-    CGFloat gap = 1.0;
+    CGFloat gap = 2.0;  // HIG: 2px between a stepper and its field
     CGFloat fieldW = frame.size.width - TimerFieldStepperWidth - gap;
     _field = [[NSTextField alloc] initWithFrame:NSMakeRect(0, 0, fieldW, frame.size.height)];
     [_field setBezeled:YES];
@@ -41,6 +41,12 @@ static const CGFloat TimerFieldStepperWidth = 15.0;
     [_stepper setAutorepeat:YES];
     [_stepper setTarget:self];
     [_stepper setAction:@selector(stepperChanged:)];
+    // HIG: let the stepper keep its natural toolkit height — don't stretch it to
+    // the tall display field. Size to fit, then center it vertically beside the box.
+    [_stepper sizeToFit];
+    CGFloat stepperH = [_stepper frame].size.height;
+    [_stepper setFrame:NSMakeRect(fieldW + gap, (frame.size.height - stepperH) / 2.0,
+                                  TimerFieldStepperWidth, stepperH)];
     [self addSubview:_stepper];
 
     [self setValue:min];

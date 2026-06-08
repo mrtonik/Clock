@@ -268,27 +268,25 @@ static const NSTimeInterval AlarmRingMaxSeconds = 300.0;
 - (void)startRingingForEntry:(AlarmEntry *)entry {
   [self stopRinging];
   // Sound only if this runtime can actually output it; otherwise the alarm still
-  // fires visually (the modal alert below) — it just doesn't ring.
+  // fires visually (the modal alert below) — it just doesn't ring. The sound
+  // re-loops via the NSSound delegate, which the modal run loop services.
   if ([ClockSounds outputAvailable]) {
     NSString *path = [ClockSounds pathForSoundNamed:[entry soundName]];
     _alarmSound = [[NSSound alloc] initWithContentsOfFile:path byReference:NO];
-    [_alarmSound setLoops:YES];  // ring continuously at the backend, no run-loop upkeep
+    [_alarmSound setDelegate:self];
     [_alarmSound play];
   }
   _ringing = YES;
-  _ringStart = [NSDate timeIntervalSinceReferenceDate];
   [self showRingAlertForEntry:entry];
 }
 
 // Application-modal: an alarm is an app-level event the user must acknowledge, not a
 // floating tool (an NSPanel would hide when Clock isn't active, leaving the sound
-// playing with no visible Stop). We can't just call -[NSAlert runModal]: GNUstep's
-// -runModalForWindow: blocks in DPSPeekEvent (distantFuture) between events and never
-// services NSTimers, so neither the 5-minute cap nor the sound-loop upkeep would run.
-// Instead we build the alert's panel ourselves (the two steps -runModal does
-// internally — _setupPanel / sizePanelToFit, reached via performSelector to stay
-// warning-free) and drive the modal session in a loop we own. The Stop button calls
-// -stopModal, making runModalSession: return a non-continue code; the cap just breaks.
+// playing with no visible Stop). Use Eau's own -[NSAlert runModal] (the path the quit
+// dialog uses): Eau manages and frees its alert panel itself, so we must NOT drive the
+// modal session or order/release the panel by hand — that use-after-frees the panel
+// Eau deallocs on the Stop click (see gershwin-gotchas.md). Eau's modal loop services
+// default-mode timers, so the 5-minute cap is a plain NSTimer that ends it via -stopModal.
 - (void)showRingAlertForEntry:(AlarmEntry *)entry {
   NSString *label = [[entry label] length] > 0 ? [entry label]
                                                : NSLocalizedString(@"Alarm", @"default alarm label");
@@ -297,37 +295,35 @@ static const NSTimeInterval AlarmRingMaxSeconds = 300.0;
   [alert setInformativeText:[self timeStringForHour:[entry hour] minute:[entry minute]]];
   [alert addButtonWithTitle:NSLocalizedString(@"Stop", @"button")];
 
-  [alert performSelector:@selector(_setupPanel)];  // builds the GSAlertPanel (-window)
-  NSWindow *panel = [alert window];
-  if ([panel respondsToSelector:@selector(sizePanelToFit)]) {
-    [panel performSelector:@selector(sizePanelToFit)];
-  }
-
-  NSModalSession session = [NSApp beginModalSessionForWindow:panel];
-  while (_ringing) {
-    if ([NSDate timeIntervalSinceReferenceDate] - _ringStart >= AlarmRingMaxSeconds) {
-      break;  // unattended 5-minute cap
-    }
-    if ([NSApp runModalSession:session] != NSRunContinuesResponse) {
-      break;  // Stop clicked
-    }
-    if (_alarmSound != nil && ![_alarmSound isPlaying]) {
-      [_alarmSound play];  // fallback if the backend ignores setLoops:
-    }
-    // Pace the loop (~10 Hz) and let the rest of the app's timers/events run.
-    [[NSRunLoop currentRunLoop] runMode:NSDefaultRunLoopMode
-                             beforeDate:[NSDate dateWithTimeIntervalSinceNow:0.1]];
-  }
-  [NSApp endModalSession:session];
-  [panel orderOut:nil];
+  // Unattended 5-minute cap: ends the modal even if the user never clicks Stop.
+  NSTimer *cap = [NSTimer scheduledTimerWithTimeInterval:AlarmRingMaxSeconds
+                                                  target:self
+                                                selector:@selector(ringCapFired:)
+                                                userInfo:nil
+                                                 repeats:NO];
+  [alert runModal];
+  [cap invalidate];
   [self stopRinging];
+}
+
+// The cap elapsed with the alert still up: end the modal so the ring stops.
+- (void)ringCapFired:(NSTimer *)timer {
+  [NSApp stopModal];
 }
 
 - (void)stopRinging {
   _ringing = NO;
   [_alarmSound stop];
+  [_alarmSound setDelegate:nil];
   [_alarmSound release];
   _alarmSound = nil;
+}
+
+// NSSound finished a pass — replay it so the alarm rings continuously.
+- (void)sound:(NSSound *)sound didFinishPlaying:(BOOL)finished {
+  if (_ringing && sound == _alarmSound) {
+    [_alarmSound play];
+  }
 }
 
 // ---- Selection / buttons ----

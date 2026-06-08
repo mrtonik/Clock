@@ -151,18 +151,24 @@ static const CGFloat TimerButtonMinWidth = 80.0;
 }
 
 - (void)addColonAtX:(CGFloat)x y:(CGFloat)y width:(CGFloat)width height:(CGFloat)height {
-  NSTextField *colon = ClockMakeLabel(
-      NSMakeRect(x, y, width, height),
-      ClockMonoFont(APPM_SIZE_DISPLAY_MED, [NSFont boldSystemFontOfSize:APPM_SIZE_DISPLAY_MED]),
-      NSCenterTextAlignment);
+  NSFont *font =
+      ClockMonoFont(APPM_SIZE_DISPLAY_MED, [NSFont boldSystemFontOfSize:APPM_SIZE_DISPLAY_MED]);
+  // A borderless field top-aligns its text, so a full-height ":" rides too high
+  // versus the bezeled boxes (which center). Shrink the label to one line height
+  // and center that within the field's vertical extent so the colon lines up.
+  CGFloat lineH = ceil([font ascender] - [font descender]);
+  NSTextField *colon = ClockMakeLabel(NSMakeRect(x, y + (height - lineH) / 2.0, width, lineH),
+                                      font, NSCenterTextAlignment);
   [colon setStringValue:@":"];
   [colon setAutoresizingMask:(NSViewMinXMargin | NSViewMaxXMargin | NSViewMinYMargin)];
   [_view addSubview:colon];
 }
 
+// Captions sit flush-left over their fields (the frame's x is the field's left
+// edge), not centered over the field+stepper group.
 - (void)addCaption:(NSString *)text atX:(CGFloat)x y:(CGFloat)y width:(CGFloat)width {
   NSTextField *label =
-      ClockMakeLabel(NSMakeRect(x, y, width, 16.0), APPM_FONT_SMALL, NSCenterTextAlignment);
+      ClockMakeLabel(NSMakeRect(x, y, width, 16.0), APPM_FONT_SMALL, NSLeftTextAlignment);
   [label setStringValue:text];
   [label setAutoresizingMask:(NSViewMinXMargin | NSViewMaxXMargin | NSViewMinYMargin)];
   [_view addSubview:label];
@@ -257,23 +263,25 @@ static const CGFloat TimerButtonMinWidth = 80.0;
   }
 }
 
-// Countdown reached zero: stop, zero the readout, start the looping alarm.
+// Countdown reached zero: stop, zero the readout, then ring + show the alert.
 - (void)finish {
   [self stopDisplayTimer];
   _remaining = 0.0;
   _state = TimerStatePaused;
   [self showSeconds:0.0];
-  [self startAlarm];
   [self updateControls];
   [self syncMenu];
+  [self startAlarm];  // rings + runs the modal alert (blocks until Stop / cap)
 }
 
-// ---- Alarm: loop the chosen sound until stopped or the 5-minute cap ----
+// ---- Alarm: ring the chosen sound and show a modal "Timer Finished" alert,
+//      until the user stops it or the 5-minute cap elapses ----
 
 - (void)startAlarm {
   [self stopAlarm];
-  // Sound only if this runtime can output it; the zeroed readout + enabled Stop
-  // remain the visual "timer ended" cue when it can't.
+  // Sound only if this runtime can output it; the modal alert below is the visual
+  // "timer ended" cue either way (so a silent runtime still notifies). The sound
+  // re-loops via the NSSound delegate, which the modal run loop services.
   if ([ClockSounds outputAvailable]) {
     _alarmSound = [[NSSound alloc] initWithContentsOfFile:[self selectedSoundPath]
                                               byReference:NO];
@@ -281,28 +289,46 @@ static const CGFloat TimerButtonMinWidth = 80.0;
     [_alarmSound play];
   }
   _alarming = YES;
-  _alarmTimeout = [[NSTimer scheduledTimerWithTimeInterval:TimerAlarmMaxSeconds
-                                                    target:self
-                                                  selector:@selector(alarmTimedOut:)
-                                                  userInfo:nil
-                                                   repeats:NO] retain];
+  [self showTimerAlert];
+}
+
+// Application-modal acknowledgment of the end-of-timer event (HIG: announce an
+// event the user must notice → app-modal alert). Use Eau's own -[NSAlert runModal]
+// (the same path the quit dialog uses): Eau swizzles it to manage focus and to
+// order out / free its alert panel itself, so we must NOT drive the modal session
+// or touch the panel by hand — doing so use-after-frees the panel Eau deallocs on
+// the Stop click. Eau's modal loop services default-mode timers (its own button
+// handler relies on -performSelector:afterDelay:), so the cap timer below fires.
+- (void)showTimerAlert {
+  NSAlert *alert = [[[NSAlert alloc] init] autorelease];
+  [alert setMessageText:NSLocalizedString(@"Timer Finished", @"end-of-timer alert title")];
+  [alert setInformativeText:TimerHumanizeDuration(_setDuration)];
+  [alert addButtonWithTitle:NSLocalizedString(@"Stop", @"button")];
+
+  // Unattended 5-minute cap: ends the modal even if the user never clicks Stop.
+  NSTimer *cap = [NSTimer scheduledTimerWithTimeInterval:TimerAlarmMaxSeconds
+                                                  target:self
+                                                selector:@selector(alarmCapFired:)
+                                                userInfo:nil
+                                                 repeats:NO];
+  [alert runModal];
+  [cap invalidate];
+  [self stopAlarm];
+  [self updateControls];
+  [self syncMenu];
+}
+
+// The cap elapsed with the alert still up: end the modal so showTimerAlert returns.
+- (void)alarmCapFired:(NSTimer *)timer {
+  [NSApp stopModal];
 }
 
 - (void)stopAlarm {
   _alarming = NO;
-  [_alarmTimeout invalidate];
-  [_alarmTimeout release];
-  _alarmTimeout = nil;
   [_alarmSound stop];
   [_alarmSound setDelegate:nil];
   [_alarmSound release];
   _alarmSound = nil;
-}
-
-- (void)alarmTimedOut:(NSTimer *)timer {
-  [self stopAlarm];
-  [self updateControls];
-  [self syncMenu];
 }
 
 // NSSound finished a pass — replay it so the alarm rings continuously.
@@ -351,13 +377,6 @@ static const CGFloat TimerButtonMinWidth = 80.0;
   if (![self canStop]) {
     return;
   }
-  // While the alarm rings, Stop just silences it (the countdown is already done).
-  if (_alarming) {
-    [self stopAlarm];
-    [self updateControls];
-    [self syncMenu];
-    return;
-  }
   _remaining = _endStamp - ClockMonotonicNow();
   if (_remaining < 0.0) {
     _remaining = 0.0;
@@ -393,8 +412,10 @@ static const CGFloat TimerButtonMinWidth = 80.0;
   return ((_state == TimerStateIdle) ? [self durationFromFields] : _remaining) > 0.0;
 }
 
+// The alarm runs inside its own modal loop (the Clock window is blocked there),
+// so Stop only governs pausing a running countdown; the alert owns silencing.
 - (BOOL)canStop {
-  return (_state == TimerStateRunning || _alarming);
+  return (_state == TimerStateRunning);
 }
 
 - (BOOL)canReset {

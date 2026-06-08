@@ -33,6 +33,22 @@ int main(void) {
   PASS(HMSEqual(TimerSplitInterval(360000.0), 99, 59, 59), "saturates at 99:59:59");
   END_SET("clamping")
 
+  // No .strings table is loaded here, so NSLocalizedString returns the key
+  // verbatim — which is the English format string, e.g. "%ld minutes".
+  START_SET("humanize — natural-language duration")
+  PASS([TimerHumanizeDuration(0.0) isEqualToString:@"0 seconds"], "zero reads 0 seconds");
+  PASS([TimerHumanizeDuration(1.0) isEqualToString:@"1 second"], "singular second");
+  PASS([TimerHumanizeDuration(45.0) isEqualToString:@"45 seconds"], "seconds only");
+  PASS([TimerHumanizeDuration(60.0) isEqualToString:@"1 minute"], "singular minute, no seconds");
+  PASS([TimerHumanizeDuration(300.0) isEqualToString:@"5 minutes"], "minutes only");
+  PASS([TimerHumanizeDuration(90.0) isEqualToString:@"1 minute 30 seconds"], "minute + seconds");
+  PASS([TimerHumanizeDuration(3600.0) isEqualToString:@"1 hour"], "singular hour only");
+  PASS([TimerHumanizeDuration(3661.0) isEqualToString:@"1 hour 1 minute 1 second"],
+       "all three, all singular");
+  PASS([TimerHumanizeDuration(7323.0) isEqualToString:@"2 hours 2 minutes 3 seconds"],
+       "all three, mixed plural");
+  END_SET("humanize — natural-language duration")
+
   [pool release];
   return 0;
 }

@@ -45,8 +45,7 @@ typedef enum {
   NSTimeInterval _endStamp;     // monotonic instant the countdown hits zero
 
   NSSound *_alarmSound;         // looping end-of-timer sound (nil when silent)
-  NSTimer *_alarmTimeout;       // 5-minute auto-stop for the alarm
-  BOOL _alarming;               // alarm sound currently looping
+  BOOL _alarming;               // end-of-timer alarm active (sound + alert)
 }
 
 // The tab's content view.

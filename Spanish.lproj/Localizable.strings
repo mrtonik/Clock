@@ -72,6 +72,15 @@
 "Seconds" = "Segundos";
 "Sound when Timer Ends:" = "Sonido al finalizar el temporizador:";
 
+/* End-of-timer alert + natural-language duration (singular / plural per unit) */
+"Timer Finished" = "Temporizador terminado";
+"%ld hour" = "%ld hora";
+"%ld hours" = "%ld horas";
+"%ld minute" = "%ld minuto";
+"%ld minutes" = "%ld minutos";
+"%ld second" = "%ld segundo";
+"%ld seconds" = "%ld segundos";
+
 /* Lap row */
 "Lap %ld" = "Vuelta %ld";
 
