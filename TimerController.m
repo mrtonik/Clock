@@ -150,16 +150,25 @@ static const CGFloat TimerButtonMinWidth = 80.0;
   return f;
 }
 
+// Lift (points) applied to the ":" glyph's baseline so it sits centered with the
+// digits. GNUstep vertically centers the borderless label's text, which puts the
+// colon's *centroid* at the box center — but the dots sit low in the line box (a
+// lot of empty descender space beneath them), so it reads a touch low next to the
+// digits. Frame/height tweaks don't help (the cell re-centers regardless); a
+// baseline offset does. ~3pt lands the dots symmetrically within the 26pt digits.
+static const CGFloat TimerColonBaselineLift = 3.0;
+
 - (void)addColonAtX:(CGFloat)x y:(CGFloat)y width:(CGFloat)width height:(CGFloat)height {
   NSFont *font =
       ClockMonoFont(APPM_SIZE_DISPLAY_MED, [NSFont boldSystemFontOfSize:APPM_SIZE_DISPLAY_MED]);
-  // A borderless field top-aligns its text, so a full-height ":" rides too high
-  // versus the bezeled boxes (which center). Shrink the label to one line height
-  // and center that within the field's vertical extent so the colon lines up.
-  CGFloat lineH = ceil([font ascender] - [font descender]);
-  NSTextField *colon = ClockMakeLabel(NSMakeRect(x, y + (height - lineH) / 2.0, width, lineH),
-                                      font, NSCenterTextAlignment);
-  [colon setStringValue:@":"];
+  NSTextField *colon = ClockMakeLabel(NSMakeRect(x, y, width, height), font, NSCenterTextAlignment);
+  NSMutableParagraphStyle *ps = [[[NSMutableParagraphStyle alloc] init] autorelease];
+  [ps setAlignment:NSCenterTextAlignment];
+  NSDictionary *attrs = [NSDictionary dictionaryWithObjectsAndKeys:
+      font, NSFontAttributeName, ps, NSParagraphStyleAttributeName,
+      [NSNumber numberWithDouble:TimerColonBaselineLift], NSBaselineOffsetAttributeName, nil];
+  [colon setAttributedStringValue:[[[NSAttributedString alloc] initWithString:@":"
+                                                                   attributes:attrs] autorelease]];
   [colon setAutoresizingMask:(NSViewMinXMargin | NSViewMaxXMargin | NSViewMinYMargin)];
   [_view addSubview:colon];
 }
