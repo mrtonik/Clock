@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# transient screenshot diffs / masked intermediates (goldens/ ARE committed)
+artifacts/
+
+# crash dumps
+*.core
